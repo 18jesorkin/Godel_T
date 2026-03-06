@@ -1,0 +1,10 @@
+name = "Godel_T"
+version = "0.1.0"
+defaultTargets = ["godel_t"]
+
+[[lean_lib]]
+name = "GodelT"
+
+[[lean_exe]]
+name = "godel_t"
+root = "Main"
